@@ -161,7 +161,7 @@ circle (model.time)
 * Trig functions such as sin and cos are used to make the circle move back and forth across the screen. The usual pattern 
  of writing them is (**x** * sin (**y** * model.time)) where **x** is the distance the object moves, and **y** represents the speed. For our purposes, sin and cos are mostly interchangeable.
 
-### Note about using move and rotate together: 
+##### Note about using move and rotate together: 
 
 General rule of thumb: use _rotate_ first.
  
