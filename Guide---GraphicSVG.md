@@ -3,6 +3,7 @@ Refer to the official guide on Elm at https://guide.elm-lang.org/ for an introdu
 
 ## Setup
 Once logged on to www.macoutreach.rocks , click on the Game Slot (the second icon from the left in the top row). You will come to a screen that looks similar to this:
+
 ![IDE Window](https://github.com/rehanayub10/graphicsvg/blob/master/img/pic1.png)
 
 1. The **top-left** box contains the initial “boilerplate” code for your program. All the code you write will also go here.
