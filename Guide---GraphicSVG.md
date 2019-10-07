@@ -3,8 +3,7 @@ Refer to the official guide on Elm at https://guide.elm-lang.org/ for an introdu
 
 ## Setup
 Once logged on to www.macoutreach.rocks , click on the Game Slot (the second icon from the left in the top row). You will come to a screen that looks similar to this:
-
-image
+![IDE Window](https://github.com/rehanayub10/graphicsvg/blob/master/img/pic1.png)
 
 1. The **top-left** box contains the initial “boilerplate” code for your program. All the code you write will also go here.
 2. The **bottom-left** box contains code that is written into the webpage so that it cannot be manipulated by the user. This accompanies the boilerplate code on the top-left screen (if you’re curious, try to guess what the numbers mean in _view model = collage 192 128 (myShapes model)_
@@ -39,7 +38,7 @@ Conversely, if you want to do a literal “Hello, World!” program replace the 
 
 Navigate to the red box at the top of your screen and click on “Shape Creator”. A screen will open in a new tab that looks like this: 
 
-image
+![](https://github.com/rehanayub10/graphicsvg/blob/master/img/pic2.png)
 
 1. This is a list of (most of) the stencils in GraphicSVG, with the parameters they take. Be sure to play around and understand how each of them work. As an example, click on wedge 10 15.
 2. You can choose to fill or outline your shape. If you click on solid, you can toggle through different types of outlines. Note: To fill AND outline, you will have to write your code like this: 
