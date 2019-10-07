@@ -1,5 +1,5 @@
 # A Beginner’s Guide to GraphicSVG
-Refer to the official guide on Elm at https://guide.elm-lang.org/ for an introduction to Elm.
+Refer to the official guide on Elm at https://guide.elm-lang.org/ for an introduction to Elm (not necessary to get started with the material in this guide, but definitely helpful later on).
 
 ## Setup
 Once logged on to www.macoutreach.rocks , click on the Game Slot (the second icon from the left in the top row). You will come to a screen that looks similar to this:
